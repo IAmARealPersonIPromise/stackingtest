@@ -83,7 +83,7 @@
 #define GRAVITY_CMSS        980.665f
 
 // Timeout: if no measurement for this long, mark invalid
-#define MEASUREMENT_TIMEOUT_US  2000000  // 2 seconds
+#define MEASUREMENT_TIMEOUT_US  2000000000  // 20 seconds
 
 #define RANGEFINDER_MIN_ALT_CM  10
 
